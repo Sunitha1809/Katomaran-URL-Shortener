@@ -52,6 +52,6 @@ npm start
 - Short URLs follow the pattern: http://localhost:5000/r/:code
 
 ## Video Demo
-[Add your Loom video link here]
+[https://drive.google.com/file/d/1jRoLGjwhNwPmT-Ksj6o34YSDs9z4oJjR/view?usp=drive_link]
 
 This project is a part of a hackathon run by https://katomaran.com
