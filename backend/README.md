@@ -17,24 +17,25 @@ A full-stack URL Shortener application where users can create short links for lo
 
 ### Backend Setup
 cd backend
-
 npm install
-
 node server.js
 
 ### Frontend Setup
 cd frontend
-
 npm install
-
 npm start
 
 ## Features
 - User signup and login with JWT authentication
 - Shorten long URLs with unique short codes
+- Custom alias for short URLs
 - Click short URL to redirect to original URL
 - Dashboard to view and manage all URLs
 - Analytics with total click count and visit history
+- QR code generation for each URL
+- Expiry date for links
+- Edit destination URL
+- Charts for daily click trends
 - Copy short URL to clipboard
 - Delete URLs
 
