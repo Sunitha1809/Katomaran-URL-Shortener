@@ -1,57 +1,47 @@
-# URL Shortener - Katomaran Hackathon 2026
-
-A full-stack URL Shortener application where users can create short links for long URLs and track basic analytics such as click count, creation date, and recent visits.
-
-## Tech Stack
-- Frontend: React.js
-- Backend: Node.js + Express
-- Database: MongoDB (Local)
-- Authentication: JWT
-
 ## Setup Instructions
 
 ### Prerequisites
-- Node.js v18+ installed
-- MongoDB installed locally
+
+- Node.js v18 or later
+- MongoDB installed and running locally
+- Git installed
 - Ports 3000 and 5000 available
 
-### Backend Setup
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Sunitha1809/Katomaran-URL-Shortener.git
+cd Katomaran-URL-Shortener
+```
+
+### 2. Start the Backend
+
+Open a terminal and run:
+
+```bash
 cd backend
 npm install
 node server.js
+```
 
-### Frontend Setup
+The backend should run on port 5000, provided the application is configured to use that port.
+
+### 3. Start the Frontend
+
+Open a second terminal from the project root and run:
+
+```bash
 cd frontend
 npm install
 npm start
+```
 
-## Features
-- User signup and login with JWT authentication
-- Shorten long URLs with unique short codes
-- Custom alias for short URLs
-- Click short URL to redirect to original URL
-- Dashboard to view and manage all URLs
-- Analytics with total click count and visit history
-- QR code generation for each URL
-- Expiry date for links
-- Edit destination URL
-- Charts for daily click trends
-- Copy short URL to clipboard
-- Delete URLs
+The frontend should be accessible at `http://localhost:3000`, provided the application is configured to use that port.
 
-## Assumptions
-- MongoDB is installed and running locally on port 27017
-- No external URL shortening service is used
-- Passwords are hashed using bcryptjs
-- JWT tokens expire in 7 days
+### 4. Start MongoDB
 
-## Architecture
-- Frontend (React) runs on port 3000
-- Backend (Express) runs on port 5000
-- MongoDB runs on port 27017
-- Short URLs follow the pattern: http://localhost:5000/r/:code
+Ensure MongoDB is running locally on port 27017 and that the backend is configured with the correct MongoDB connection string.
 
-## Video Demo
-[https://drive.google.com/file/d/1jRoLGjwhNwPmT-Ksj6o34YSDs9z4oJjR/view?usp=drive_link]
+### 5. Open the Application
 
-This project is a part of a hackathon run by https://katomaran.com
+Visit `http://localhost:3000` in your browser and register or log in to explore the application.
